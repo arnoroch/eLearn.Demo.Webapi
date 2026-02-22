@@ -1,0 +1,6 @@
+@eLearn.Demo.WebApi_HostAddress = http://localhost:5023
+
+GET {{eLearn.Demo.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
